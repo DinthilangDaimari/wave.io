@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "expire_date": "2026-12-27",
+  "title": "DINTHILANG",
+  "status": "VERSION EXPIRED",
+  "heading": "Your App Version Has Expired!",
+  "description": "Thank you for using Dinthilang. This version is no longer supported.",
+  "close_button": "CLOSE",
+  "close_action": "exit_app",
+  "update_button": "UPDATE NOW",
+  "update_action": "open_url",
+  "update_link": "https://dinthilangdaimari.github.io/Din.io/"
+
+// ORIGINAL CONFIGURATION (PRESERVED)
+  /* {
+       "title": "UPDATE NOW",
+       "description": "Hello User This App Has Been Expired. Please Download The Latest Version Using The Link Below. Thankyou For Using Our Mods Have A Great Day.",
+       "expire_date": "2026-12-01",
+       "enc_sig": "IHB0cnYkIXdxIyAmJnR6ICAmciYkeiNwdntweiQmc3B6cSB2dyB6Jnd6cnV1dyd0JHF3d3AnISN6IXMkJ3d1cg==",
+       "join_url": "https://dinthilangdaimari.github.io/Din.io/",
+       "join_btn_text": "DOWNLOAD",
+       "exit_btn_text": "EXIT",
+       "logo_file_name": "log.json"
+    } */
+}
