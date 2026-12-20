@@ -1,17 +1,14 @@
 {
-  "credit": "ULTIMATE ILLUSION",
   "show_dialog": true,
   "update_available": true,
   "expire_date": "01-01-2027",
-
   "update": {
     "title": "UPDATE AVAILABLE",
     "subtitle": "A new version is available!",
     "whatsnew": "Bug fixes\nImproved performance",
-    "button": "VISIT WEBSITE",
+    "button": "UPDATE NOW",
     "link": "https://dinthilangdaimari.github.io/Din.io/"
   },
-
   "expired": {
     "title": "APP EXPIRED",
     "subtitle": "This version has expired. Please request the latest version.",
