@@ -1,12 +1,2 @@
-{
-  "enabled": true,
-  "expire_date": "2026-12-20",
-  "title": "DINTHILANG",
-  "heading": "Your App Version Has Expired!",
-  "description": "This version is no longer supported.",
-  "close_button": "CLOSE",
-  "close_action": "exit_app",
-  "update_button": "UPDATE NOW",
-  "update_action": "open_url",
-  "update_link": "https://dinthilangdaimari.github.io/Din.io/"
-}
+"expire_date": "2026-12-20",
+"enabled": true
