@@ -1,22 +1,12 @@
 {
   "credit": "ULTIMATE ILLUSION",
+  "heading": "MODDED BY DINTHILANG",
   "show_dialog": true,
-  "update_available": true,
-  "expire_date": "01-01-2027",
-
-  "update": {
-    "title": "UPDATE AVAILABLE",
-    "subtitle": "A new version is available!",
-    "whatsnew": "Bug fixes and improvements",
-    "button": "UPDATE NOW",
-    "link": "https://dinthilangdaimari.github.io/Din.io/"
-  },
-
-  "expired": {
-    "title": "APP EXPIRED",
-    "subtitle": "This version has expired.",
-    "whatsnew": "Please request the latest version.",
-    "button": "CLOSE",
-    "link": ""
-  }
+  "expiry_date": "30-12-2026",
+  "title": "🚀 Update Available",
+  "subtitle": "✨ New Version Release ✨",
+  "whatsnew": "Improved app performance\nFixed major bugs\nEnhanced security",
+  "btn_update": "Request Update",
+  "btn_exit": "Exit",
+  "link": "https://www.instagram.com/dinthilangdaimari?cnvx=dmVkcjM2a2RxenE5"
 }
